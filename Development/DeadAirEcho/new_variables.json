@@ -1,0 +1,198 @@
+{
+  "DialoguePlayed": {
+    "type": "bool",
+    "default": false
+  },
+  "DialogueActive": {
+    "type": "bool",
+    "default": false
+  },
+  "DialogueStage": {
+    "type": "int",
+    "default": 0
+  },
+  "DialogueNode": {
+    "type": "int",
+    "default": 0
+  },
+  "DialogueChoice": {
+    "type": "int",
+    "default": -1
+  },
+  "DialogueAt": {
+    "type": "real",
+    "default": 0
+  },
+  "DialogueSceneAt": {
+    "type": "real",
+    "default": 0
+  },
+  "DialogueFull": {
+    "type": "bool",
+    "default": false
+  },
+  "DialogueVoice": {
+    "type": "object:/Script/Engine.AudioComponent",
+    "default": null
+  },
+  "DialogueZH1": {
+    "type": "string",
+    "default": ""
+  },
+  "DialogueZH2": {
+    "type": "string",
+    "default": ""
+  },
+  "DialogueEN1": {
+    "type": "string",
+    "default": ""
+  },
+  "DialogueEN2": {
+    "type": "string",
+    "default": ""
+  },
+  "DialogueSpeakerZH": {
+    "type": "string",
+    "default": "艾德溫・卡里爾"
+  },
+  "DialogueSpeakerEN": {
+    "type": "string",
+    "default": "Edwin Carrier"
+  },
+  "DialogueDuration": {
+    "type": "real",
+    "default": 0
+  },
+  "DialogueRevealSeconds": {
+    "type": "real",
+    "default": 2.2
+  },
+  "DialogueTransitionAt": {
+    "type": "real",
+    "default": -10
+  },
+  "DialogueFrameNode": {
+    "type": "int",
+    "default": 0
+  },
+  "DialogueFrameStage": {
+    "type": "int",
+    "default": 0
+  },
+  "DialogueArrivalBeat": {
+    "type": "int",
+    "default": 0
+  },
+  "EchoMID": {
+    "type": "object:/Script/Engine.MaterialInstanceDynamic",
+    "default": null
+  },
+  "EchoAt": {
+    "type": "real",
+    "default": -1000
+  },
+  "EchoLastAt": {
+    "type": "real",
+    "default": -1000
+  },
+  "EchoCooldown": {
+    "type": "real",
+    "default": 2.0
+  },
+  "EchoRange": {
+    "type": "real",
+    "default": 250
+  },
+  "EchoExpandSeconds": {
+    "type": "real",
+    "default": 1.2
+  },
+  "EchoFoundAt": {
+    "type": "real",
+    "default": -1000
+  },
+  "EchoFoundPending": {
+    "type": "bool",
+    "default": false
+  },
+  "EchoCount": {
+    "type": "int",
+    "default": 0
+  },
+  "EchoFoundCount": {
+    "type": "int",
+    "default": 0
+  },
+  "EchoBlinkAt": {
+    "type": "real",
+    "default": -1000
+  },
+  "EchoNextBlink": {
+    "type": "real",
+    "default": 2
+  },
+  "EchoFrame": {
+    "type": "int",
+    "default": 0
+  },
+  "EchoLastSerial": {
+    "type": "int",
+    "default": -1
+  },
+  "EchoListenerReady": {
+    "type": "bool",
+    "default": false
+  },
+  "TypeAt": {
+    "type": "real",
+    "default": 0
+  },
+  "TypeLastCount": {
+    "type": "int",
+    "default": 0
+  },
+  "TypeLastNode": {
+    "type": "int",
+    "default": -1
+  },
+  "TypeCount": {
+    "type": "int",
+    "default": 0
+  },
+  "EchoX0": {
+    "type": "real",
+    "default": 0
+  },
+  "EchoZ0": {
+    "type": "real",
+    "default": 0
+  },
+  "EchoT0": {
+    "type": "real",
+    "default": -1000
+  },
+  "EchoX1": {
+    "type": "real",
+    "default": 0
+  },
+  "EchoZ1": {
+    "type": "real",
+    "default": 0
+  },
+  "EchoT1": {
+    "type": "real",
+    "default": -1000
+  },
+  "EchoX2": {
+    "type": "real",
+    "default": 0
+  },
+  "EchoZ2": {
+    "type": "real",
+    "default": 0
+  },
+  "EchoT2": {
+    "type": "real",
+    "default": -1000
+  }
+}

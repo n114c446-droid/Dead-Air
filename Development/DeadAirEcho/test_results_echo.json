@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-25",
+  "stage": "saved_and_PIE_validated",
+  "checks": [
+    {
+      "name": "dynamic_material_created",
+      "pass": true
+    },
+    {
+      "name": "native_R_pulse",
+      "pass": true
+    },
+    {
+      "name": "discovery_cue",
+      "pass": true
+    },
+    {
+      "name": "eye_blink_states",
+      "pass": true
+    },
+    {
+      "name": "echo_origin_moves_with_player",
+      "pass": true
+    },
+    {
+      "name": "player_type_ticks",
+      "pass": true
+    },
+    {
+      "name": "type_ticks_only_Turner",
+      "pass": true
+    },
+    {
+      "name": "two_second_cooldown",
+      "pass": true
+    },
+    {
+      "name": "Morse_still_enters",
+      "pass": true
+    },
+    {
+      "name": "echo_not_during_Morse",
+      "pass": true
+    }
+  ],
+  "previous_dialogue_assets_unchanged": {
+    "Content/Blueprints/UI/BP_DeadAirHUD_Dialogue.uasset": true,
+    "Content/Blueprints/UI/GM_DeadAir_Dialogue.uasset": true
+  },
+  "assets": {
+    "hud": "/Game/Blueprints/UI/BP_DeadAirHUD_Echo.BP_DeadAirHUD_Echo",
+    "game_mode": "/Game/Blueprints/UI/GM_DeadAir_Echo.GM_DeadAir_Echo",
+    "material": "/Game/UI/DeadAir/Echo/M_EchoExploration.M_EchoExploration",
+    "map": "/Game/Maps/Map_Lobby.Map_Lobby"
+  },
+  "visual_checks": [
+    "Native R pressed: near-black idle exploration, radial reveal from player, then fade back to darkness.",
+    "Moved player through original Pawn AddMovementInput, pressed R again; visible circle origin follows player.",
+    "Original dialogue and E/F Morse entry displayed in real PIE."
+  ],
+  "limits": [
+    "Audio event triggering and spatial attenuation configuration verified; no claim of independently listening to speaker mix.",
+    "Current lobby room bounds and full-object reveal regions are authored for this lobby. This is not a general-purpose collision-aware visibility system for future rooms; new walls/doors require their own occlusion authoring.",
+    "The glove is animated in the HUD badge; the player sprite hand and existing cursor art have not been repainted.",
+    "Forward/back gaze frames are imported; current animation uses idle blink and wide pulse eye."
+  ],
+  "test_flags_restored": true,
+  "saved_defaults": {
+    "DialoguePlayed": false,
+    "EchoCount": 0,
+    "TypeCount": 0
+  }
+}

@@ -1,0 +1,58 @@
+[
+  [
+    "今、今晚來的人還真多。",
+    "我以為……只是個小型發表會。",
+    "Q-quite a crowd tonight.",
+    "I… I thought this was supposed to be a small presentation.",
+    "VO_Carrier_Opening"
+  ],
+  [
+    "你再捏下去，",
+    "講稿就要先上台求救了。",
+    "Keep squeezing that script,",
+    "and it’ll be the first one onstage asking for help.",
+    null
+  ],
+  [
+    "慢慢說，",
+    "我會在台下聽。",
+    "Take your time.",
+    "I’ll be in the audience, listening.",
+    null
+  ],
+  [
+    "你到底在擔心什麼？",
+    "",
+    "What are you really worried about?",
+    "",
+    null
+  ],
+  [
+    "有那麼大聲嗎？……好吧。",
+    "我不捏了。",
+    "Was it that loud? …All right.",
+    "I’ll stop.",
+    "VO_Carrier_Reply_Joke"
+  ],
+  [
+    "那你別坐太遠。",
+    "至少……讓我知道你在。",
+    "Then don’t sit too far away.",
+    "At least… let me know you’re there.",
+    "VO_Carrier_Reply_Reassure"
+  ],
+  [
+    "發明出錯，我還知道怎麼修。可是今晚這些人……",
+    "我不知道他們想從我這裡拿走什麼。",
+    "If the invention breaks, I know how to fix it. But these people tonight…",
+    "I don’t know what they want to take from me.",
+    "VO_Carrier_Reply_Worry"
+  ],
+  [
+    "對了，手套還能用吧？",
+    "我昨晚又調整了一下。",
+    "By the way, the glove still works, right?",
+    "I made a few more adjustments last night.",
+    "VO_Carrier_GloveBridge"
+  ]
+]

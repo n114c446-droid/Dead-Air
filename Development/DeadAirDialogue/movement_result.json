@@ -1,0 +1,10 @@
+{
+  "stage": "finished",
+  "started": 32611.484,
+  "method": "Synthetic test setup in PIE; original Pawn AddMovementInput, no BP_Player edits.",
+  "at": 32666.484,
+  "start_x": -40.0,
+  "ignore_move": false,
+  "end_x": 14.010864004844308,
+  "pass": true
+}

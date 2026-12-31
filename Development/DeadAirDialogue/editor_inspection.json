@@ -1,0 +1,18 @@
+{
+  "world": "/Game/Maps/Map_Lobby.Map_Lobby",
+  "game_mode": "<Object '/Game/Blueprints/UI/GM_DeadAir_V3.GM_DeadAir_V3_C' (0x00000234C3270700) Class 'BlueprintGeneratedClass'>",
+  "hud": "/Game/Blueprints/UI/BP_DeadAirHUD_V3.BP_DeadAirHUD_V3",
+  "pie": false,
+  "fields": {
+    "ScreenMode": "0",
+    "Clock": "0.0",
+    "Controller": "None",
+    "Player": "None",
+    "ScaleX": "1.0",
+    "ScaleY": "1.0",
+    "MovementLocked": "False",
+    "LobbyMusic": "None",
+    "Muted": "False"
+  },
+  "saved_dirty": true
+}

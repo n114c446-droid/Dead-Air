@@ -1,0 +1,51 @@
+{
+  "stage": "integrated_compiled_saved_PIE_validated",
+  "date": "2026-11-25",
+  "hud": "/Game/Blueprints/UI/BP_DeadAirHUD_V3.BP_DeadAirHUD_V3",
+  "map": "/Game/Maps/Map_Lobby.Map_Lobby",
+  "game_mode": "GM_DeadAir_V3",
+  "live_route_successes": [
+    true,
+    true,
+    true
+  ],
+  "checks": [
+    {
+      "name": "first_symbol_lead_in",
+      "pass": true,
+      "detail": 0.6
+    },
+    {
+      "name": "silent_lead_in",
+      "pass": true,
+      "detail": 0.6070689022540989
+    },
+    {
+      "name": "demo_countdown_to_input",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "whole_round_perfect_score",
+      "pass": true,
+      "detail": 100
+    },
+    {
+      "name": "score_animation_success",
+      "pass": true,
+      "detail": 1.1720000000004802
+    },
+    {
+      "name": "movement_and_footsteps",
+      "pass": true,
+      "detail": 2
+    }
+  ],
+  "runtime_errors_latest_PIE": 0,
+  "full_credits_playback_visually_verified": true,
+  "credits_names_pending": true,
+  "test_callbacks_removed": true,
+  "test_variables_restored": true,
+  "audio_validation": "Asset references, playback component status, volumes and native triggers; no claim of speaker listening",
+  "story_validation": "Three fixed narrative bundles; recordings are text transcripts, not voiced dialogue"
+}

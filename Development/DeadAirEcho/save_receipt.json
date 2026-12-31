@@ -1,0 +1,29 @@
+{
+  "saved": true,
+  "dirty_content_count": 0,
+  "dirty_map_count": 0,
+  "checks_passed": 10,
+  "time_local": "2026-11-25T06:30:00.588031",
+  "files": [
+    {
+      "path": "C:\\Users\\ASUS\\Desktop\\胡秀玲期末作業\\dddduck\\Content\\Blueprints\\UI\\BP_DeadAirHUD_Echo.uasset",
+      "bytes": 3090463,
+      "sha256": "90998a21bdd00adde73b5d913fb16c3d8dedcaab1bc6c6efe82a66391f7104ea"
+    },
+    {
+      "path": "C:\\Users\\ASUS\\Desktop\\胡秀玲期末作業\\dddduck\\Content\\Blueprints\\UI\\GM_DeadAir_Echo.uasset",
+      "bytes": 20501,
+      "sha256": "66f000bb2e90951cdccc8cb42c22d8fec37720e9c3462716bcfd29f7d79a97c7"
+    },
+    {
+      "path": "C:\\Users\\ASUS\\Desktop\\胡秀玲期末作業\\dddduck\\Content\\UI\\DeadAir\\Echo\\M_EchoExploration.uasset",
+      "bytes": 22913,
+      "sha256": "76dfe51cc600e9025676295ecd4c70bbabd8c0781f58439e7e48b101e680866f"
+    },
+    {
+      "path": "C:\\Users\\ASUS\\Desktop\\胡秀玲期末作業\\dddduck\\Content\\Maps\\Map_Lobby.umap",
+      "bytes": 46826,
+      "sha256": "e5d96bfac892d435d39a4f51666a838ce443b6f973c46d78fe44e38ae4b314de"
+    }
+  ]
+}

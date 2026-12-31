@@ -1,0 +1,103 @@
+{
+  "date": "2026-11-25",
+  "stage": "compiled_saved_PIE_verified",
+  "checks": [
+    {
+      "name": "branch_1_player_line",
+      "pass": true
+    },
+    {
+      "name": "branch_1_friend_reply",
+      "pass": true
+    },
+    {
+      "name": "branch_1_glove_bridge",
+      "pass": true
+    },
+    {
+      "name": "branch_1_returns_exploration",
+      "pass": true
+    },
+    {
+      "name": "branch_2_player_line",
+      "pass": true
+    },
+    {
+      "name": "branch_2_friend_reply",
+      "pass": true
+    },
+    {
+      "name": "branch_2_glove_bridge",
+      "pass": true
+    },
+    {
+      "name": "branch_2_returns_exploration",
+      "pass": true
+    },
+    {
+      "name": "branch_3_player_line",
+      "pass": true
+    },
+    {
+      "name": "branch_3_friend_reply",
+      "pass": true
+    },
+    {
+      "name": "branch_3_glove_bridge",
+      "pass": true
+    },
+    {
+      "name": "branch_3_returns_exploration",
+      "pass": true
+    },
+    {
+      "name": "dialogue_locks_movement",
+      "pass": true
+    },
+    {
+      "name": "music_ducking",
+      "pass": true
+    },
+    {
+      "name": "music_restored",
+      "pass": true
+    },
+    {
+      "name": "original_pawn_native_movement",
+      "pass": true
+    }
+  ],
+  "movement": {
+    "stage": "finished",
+    "started": 32611.484,
+    "method": "Synthetic test setup in PIE; original Pawn AddMovementInput, no BP_Player edits.",
+    "at": 32666.484,
+    "start_x": -40.0,
+    "ignore_move": false,
+    "end_x": 14.010864004844308,
+    "pass": true,
+    "method_note": "Successful run waited for actual dialogue completion, then injected original Pawn AddMovementInput only; the legacy method label says setup but no dialogue state was mutated."
+  },
+  "parent_assets_unchanged": {
+    "Content/Blueprints/UI/GM_DeadAir_V3.uasset": true,
+    "Content/Blueprints/UI/BP_DeadAirHUD_V3.uasset": true
+  },
+  "audio_imports": {
+    "VO_Carrier_Opening": 6.530612468719482,
+    "VO_Carrier_Reply_Joke": 5.146122455596924,
+    "VO_Carrier_Reply_Reassure": 4.75428581237793,
+    "VO_Carrier_Reply_Worry": 8.907754898071289,
+    "VO_Carrier_GloveBridge": 5.56408166885376
+  },
+  "assets": {
+    "hud": "/Game/Blueprints/UI/BP_DeadAirHUD_Dialogue.BP_DeadAirHUD_Dialogue",
+    "game_mode": "/Game/Blueprints/UI/GM_DeadAir_Dialogue.GM_DeadAir_Dialogue",
+    "map": "/Game/Maps/Map_Lobby.Map_Lobby"
+  },
+  "verification_limits": [
+    "UI/native Blueprint state and audio component playback verified; no independent listening or word-for-word transcription of supplied MP3s. English subtitles are translations of the supplied Chinese filenames and approved dialogue.",
+    "Existing lobby BGM used; no separate crowd ambience supplied. Arrival paper uses existing soft paper SFX, not a newly recorded crumple loop.",
+    "Movement check invokes original Pawn AddMovementInput with synthetic movement input after actual UI dialogue completion. Dialogue unlock also verified through three actual UI playthroughs."
+  ],
+  "temporary_callbacks_removed": true
+}

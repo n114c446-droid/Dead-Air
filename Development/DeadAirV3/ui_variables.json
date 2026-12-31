@@ -1,0 +1,542 @@
+{
+  "Controller": {
+    "type": "object:/Script/Engine.PlayerController",
+    "default": null
+  },
+  "Player": {
+    "type": "object:/Script/Engine.Actor",
+    "default": null
+  },
+  "Machine": {
+    "type": "object:/Script/Engine.Actor",
+    "default": null
+  },
+  "Card": {
+    "type": "object:/Script/Engine.Actor",
+    "default": null
+  },
+  "ToneAudio": {
+    "type": "object:/Script/Engine.AudioComponent",
+    "default": null
+  },
+  "TopCapture": {
+    "type": "object:/Script/Engine.Actor",
+    "default": null
+  },
+  "TopCaptureComponent": {
+    "type": "object:/Script/Engine.SceneCaptureComponent2D",
+    "default": null
+  },
+  "PreviousZoom": {
+    "type": "int",
+    "default": -1
+  },
+  "Phase": {
+    "type": "int",
+    "default": 0
+  },
+  "Lives": {
+    "type": "int",
+    "default": 3
+  },
+  "Clues": {
+    "type": "int",
+    "default": 0
+  },
+  "TargetBits": {
+    "type": "int",
+    "default": -1
+  },
+  "PreviousBits": {
+    "type": "int",
+    "default": -1
+  },
+  "DemoIndex": {
+    "type": "int",
+    "default": 0
+  },
+  "InputIndex": {
+    "type": "int",
+    "default": 0
+  },
+  "Zoomed": {
+    "type": "int",
+    "default": 0
+  },
+  "Overlay": {
+    "type": "int",
+    "default": 0
+  },
+  "Clock": {
+    "type": "real",
+    "default": 0
+  },
+  "NextAt": {
+    "type": "real",
+    "default": 0
+  },
+  "PressAt": {
+    "type": "real",
+    "default": 0
+  },
+  "Deadline": {
+    "type": "real",
+    "default": 0
+  },
+  "MeasuredHold": {
+    "type": "real",
+    "default": 0
+  },
+  "LastSymbol": {
+    "type": "int",
+    "default": 0
+  },
+  "ExpectedSymbol": {
+    "type": "int",
+    "default": 0
+  },
+  "DotSeconds": {
+    "type": "real",
+    "default": 0.2
+  },
+  "DashSeconds": {
+    "type": "real",
+    "default": 0.6
+  },
+  "GapSeconds": {
+    "type": "real",
+    "default": 0.2
+  },
+  "LongThreshold": {
+    "type": "real",
+    "default": 0.4
+  },
+  "InputTimeout": {
+    "type": "real",
+    "default": 8
+  },
+  "ToneDown": {
+    "type": "bool",
+    "default": false
+  },
+  "AudioDown": {
+    "type": "bool",
+    "default": false
+  },
+  "MovementLocked": {
+    "type": "bool",
+    "default": false
+  },
+  "Muted": {
+    "type": "bool",
+    "default": false
+  },
+  "ScaleX": {
+    "type": "real",
+    "default": 1
+  },
+  "ScaleY": {
+    "type": "real",
+    "default": 1
+  },
+  "MouseX": {
+    "type": "real",
+    "default": 0
+  },
+  "MouseY": {
+    "type": "real",
+    "default": 0
+  },
+  "NearMachine": {
+    "type": "bool",
+    "default": false
+  },
+  "Flip": {
+    "type": "real",
+    "default": 0
+  },
+  "OverlayBlend": {
+    "type": "real",
+    "default": 0
+  },
+  "Entered": {
+    "type": "string",
+    "default": ""
+  },
+  "Status": {
+    "type": "string",
+    "default": "A / D 移動，靠近機台按 E"
+  },
+  "NoteWidth0": {
+    "type": "real",
+    "default": 142
+  },
+  "NoteWidth1": {
+    "type": "real",
+    "default": 142
+  },
+  "NoteWidth2": {
+    "type": "real",
+    "default": 142
+  },
+  "P1X": {
+    "type": "real",
+    "default": 170
+  },
+  "P1Y": {
+    "type": "real",
+    "default": 34
+  },
+  "P1W": {
+    "type": "real",
+    "default": 1080
+  },
+  "P1H": {
+    "type": "real",
+    "default": 320
+  },
+  "P2X": {
+    "type": "real",
+    "default": 170
+  },
+  "P2Y": {
+    "type": "real",
+    "default": 390
+  },
+  "P2W": {
+    "type": "real",
+    "default": 530
+  },
+  "P2H": {
+    "type": "real",
+    "default": 292
+  },
+  "P3X": {
+    "type": "real",
+    "default": 725
+  },
+  "P3Y": {
+    "type": "real",
+    "default": 390
+  },
+  "P3W": {
+    "type": "real",
+    "default": 525
+  },
+  "P3H": {
+    "type": "real",
+    "default": 292
+  },
+  "LobbyMusic": {
+    "type": "object:/Script/Engine.AudioComponent",
+    "default": null
+  },
+  "DecoderMusic": {
+    "type": "object:/Script/Engine.AudioComponent",
+    "default": null
+  },
+  "LobbyVolume": {
+    "type": "real",
+    "default": 0
+  },
+  "DecoderVolume": {
+    "type": "real",
+    "default": 0
+  },
+  "ToneVolume": {
+    "type": "real",
+    "default": 0
+  },
+  "LastTone": {
+    "type": "bool",
+    "default": false
+  },
+  "KeyVisualAt": {
+    "type": "real",
+    "default": -10
+  },
+  "ShowResults": {
+    "type": "bool",
+    "default": false
+  },
+  "ClueCuePending": {
+    "type": "bool",
+    "default": false
+  },
+  "DemoAt": {
+    "type": "real",
+    "default": 0
+  },
+  "CountdownAt": {
+    "type": "real",
+    "default": 0
+  },
+  "InputAt": {
+    "type": "real",
+    "default": 0
+  },
+  "RoundLength": {
+    "type": "real",
+    "default": 0
+  },
+  "ResultAt": {
+    "type": "real",
+    "default": 0
+  },
+  "ClueCueAt": {
+    "type": "real",
+    "default": 0
+  },
+  "LastCount": {
+    "type": "int",
+    "default": -1
+  },
+  "ScoreTarget": {
+    "type": "int",
+    "default": 0
+  },
+  "ScoreShown": {
+    "type": "int",
+    "default": 0
+  },
+  "ScoreTickAt": {
+    "type": "real",
+    "default": 0
+  },
+  "OldScoreShown": {
+    "type": "int",
+    "default": 0
+  },
+  "SymbolPoints": {
+    "type": "real",
+    "default": 0
+  },
+  "DurationPoints": {
+    "type": "real",
+    "default": 0
+  },
+  "TimingPoints": {
+    "type": "real",
+    "default": 0
+  },
+  "DurationFree": {
+    "type": "real",
+    "default": 0.04
+  },
+  "TimingFree": {
+    "type": "real",
+    "default": 0.08
+  },
+  "TimingWindow": {
+    "type": "real",
+    "default": 0.25
+  },
+  "InputGrace": {
+    "type": "real",
+    "default": 0.65
+  },
+  "CountdownBeat": {
+    "type": "real",
+    "default": 0.6
+  },
+  "ExpS0": {
+    "type": "real",
+    "default": 0
+  },
+  "ExpD0": {
+    "type": "real",
+    "default": 0
+  },
+  "ActS0": {
+    "type": "real",
+    "default": 0
+  },
+  "ActD0": {
+    "type": "real",
+    "default": 0
+  },
+  "ActV0": {
+    "type": "bool",
+    "default": false
+  },
+  "ExpS1": {
+    "type": "real",
+    "default": 0
+  },
+  "ExpD1": {
+    "type": "real",
+    "default": 0
+  },
+  "ActS1": {
+    "type": "real",
+    "default": 0
+  },
+  "ActD1": {
+    "type": "real",
+    "default": 0
+  },
+  "ActV1": {
+    "type": "bool",
+    "default": false
+  },
+  "ExpS2": {
+    "type": "real",
+    "default": 0
+  },
+  "ExpD2": {
+    "type": "real",
+    "default": 0
+  },
+  "ActS2": {
+    "type": "real",
+    "default": 0
+  },
+  "ActD2": {
+    "type": "real",
+    "default": 0
+  },
+  "ActV2": {
+    "type": "bool",
+    "default": false
+  },
+  "ExpS3": {
+    "type": "real",
+    "default": 0
+  },
+  "ExpD3": {
+    "type": "real",
+    "default": 0
+  },
+  "ActS3": {
+    "type": "real",
+    "default": 0
+  },
+  "ActD3": {
+    "type": "real",
+    "default": 0
+  },
+  "ActV3": {
+    "type": "bool",
+    "default": false
+  },
+  "ExpS4": {
+    "type": "real",
+    "default": 0
+  },
+  "ExpD4": {
+    "type": "real",
+    "default": 0
+  },
+  "ActS4": {
+    "type": "real",
+    "default": 0
+  },
+  "ActD4": {
+    "type": "real",
+    "default": 0
+  },
+  "ActV4": {
+    "type": "bool",
+    "default": false
+  },
+  "ScreenMode": {
+    "type": "int",
+    "default": 0
+  },
+  "MenuPanel": {
+    "type": "int",
+    "default": 0
+  },
+  "CaseRoute": {
+    "type": "int",
+    "default": -1
+  },
+  "CaseSerial": {
+    "type": "int",
+    "default": 0
+  },
+  "SelectedSuspect": {
+    "type": "int",
+    "default": -1
+  },
+  "ConfirmPending": {
+    "type": "bool",
+    "default": false
+  },
+  "LeadInSeconds": {
+    "type": "real",
+    "default": 0.6
+  },
+  "EndingAt": {
+    "type": "real",
+    "default": 0
+  },
+  "CreditsAt": {
+    "type": "real",
+    "default": 0
+  },
+  "CreditsDuration": {
+    "type": "real",
+    "default": 90
+  },
+  "CreditsMusic": {
+    "type": "object:/Script/Engine.AudioComponent",
+    "default": null
+  },
+  "CreditsVolume": {
+    "type": "real",
+    "default": 0
+  },
+  "CreditsFinished": {
+    "type": "bool",
+    "default": false
+  },
+  "FootstepAt": {
+    "type": "real",
+    "default": 0
+  },
+  "FootstepIndex": {
+    "type": "int",
+    "default": 0
+  },
+  "LastFootstep": {
+    "type": "int",
+    "default": -1
+  },
+  "PreviousOverlaySound": {
+    "type": "int",
+    "default": 0
+  },
+  "PreviousZoomSound": {
+    "type": "int",
+    "default": 0
+  },
+  "CursorHover": {
+    "type": "bool",
+    "default": false
+  },
+  "CursorClickAt": {
+    "type": "real",
+    "default": -10
+  },
+  "CursorRippleAt": {
+    "type": "real",
+    "default": -10
+  },
+  "CursorRippleX": {
+    "type": "real",
+    "default": 0
+  },
+  "CursorRippleY": {
+    "type": "real",
+    "default": 0
+  },
+  "CreditsText": {
+    "type": "string",
+    "default": "最後的頻率\nDEAD AIR\n\n製作團隊\n\n企劃與劇本\n待填寫\n\n程式與遊戲設計\n待填寫\n\n角色美術\n待填寫\n\n場景與介面美術\n待填寫\n\n音樂與音效\n待填寫\n\n特別感謝\n每一位聆聽這段頻率的人\n\n\n獻給那些未能說完的話\n\n\n感謝遊玩"
+  },
+  "NoteWidth3": {
+    "type": "real",
+    "default": 142
+  }
+}

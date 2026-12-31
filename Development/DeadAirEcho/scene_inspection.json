@@ -1,0 +1,88 @@
+{
+  "BG_Lobby": {
+    "loc": "<Struct 'Vector' (0x0000023499189F50) {x: 0.000000, y: -40.000000, z: 66.866029}>",
+    "rot": "<Struct 'Rotator' (0x0000023499189F50) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "class": "PaperSpriteActor"
+  },
+  "OBJ_Table_Radio": {
+    "loc": "<Struct 'Vector' (0x0000023499167530) {x: 85.000000, y: -5.000000, z: 23.000000}>",
+    "rot": "<Struct 'Rotator' (0x0000023499167530) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "class": "PaperSpriteActor"
+  },
+  "OBJ_Radio_Investigate": {
+    "loc": "<Struct 'Vector' (0x00000234991895A0) {x: 85.000000, y: -4.000000, z: 49.000000}>",
+    "rot": "<Struct 'Rotator' (0x00000234991895A0) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "class": "PaperSpriteActor"
+  },
+  "FG_Counter": {
+    "loc": "<Struct 'Vector' (0x0000023499189410) {x: -2.000000, y: -12.000000, z: 53.629939}>",
+    "rot": "<Struct 'Rotator' (0x0000023499189410) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "class": "PaperSpriteActor"
+  },
+  "Lobby_Floor": {
+    "loc": "<Struct 'Vector' (0x0000023499188920) {x: 0.000000, y: 0.000000, z: -5.000000}>",
+    "rot": "<Struct 'Rotator' (0x0000023499188920) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "class": "StaticMeshActor"
+  },
+  "Lobby_Boundary_Left": {
+    "loc": "<Struct 'Vector' (0x0000023499188920) {x: -185.000000, y: 0.000000, z: 65.000000}>",
+    "rot": "<Struct 'Rotator' (0x0000023499188920) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "class": "StaticMeshActor"
+  },
+  "Lobby_Boundary_Right": {
+    "loc": "<Struct 'Vector' (0x0000023499189190) {x: 185.000000, y: 0.000000, z: 65.000000}>",
+    "rot": "<Struct 'Rotator' (0x0000023499189190) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "class": "StaticMeshActor"
+  },
+  "Camera_Lobby_Fixed": {
+    "loc": "<Struct 'Vector' (0x00000234991890F0) {x: 0.000000, y: 500.000000, z: 66.866029}>",
+    "rot": "<Struct 'Rotator' (0x00000234991890F0) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+    "class": "CameraActor"
+  },
+  "Lobby_PixelColor": {
+    "loc": "<Struct 'Vector' (0x0000023499189B90) {x: 0.000000, y: 0.000000, z: 0.000000}>",
+    "rot": "<Struct 'Rotator' (0x000002355ED2CBA0) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "class": "PostProcessVolume"
+  },
+  "UI_InfoCard3D": {
+    "loc": "<Struct 'Vector' (0x0000023499188560) {x: 10000.000000, y: 10000.000000, z: 10000.000000}>",
+    "rot": "<Struct 'Rotator' (0x0000023499188560) {pitch: 0.000000, yaw: 90.000000, roll: 0.000000}>",
+    "class": "BP_InfoCard3D_C"
+  },
+  "MorseMachine_Interaction": {
+    "loc": "<Struct 'Vector' (0x0000023499188560) {x: 85.000000, y: 0.000000, z: 30.000000}>",
+    "rot": "<Struct 'Rotator' (0x0000023499188560) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "class": "BP_MorseMachine_C"
+  },
+  "UI_Capture_InfoCard": {
+    "loc": "<Struct 'Vector' (0x000002349918B260) {x: 10000.000000, y: 10500.000000, z: 10000.000000}>",
+    "rot": "<Struct 'Rotator' (0x000002349918B260) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+    "class": "SceneCapture2D",
+    "capture": {
+      "ortho_width": "220.0",
+      "projection_type": "<CameraProjectionMode.ORTHOGRAPHIC: 1>",
+      "texture_target": "<Object '/Game/UI/DeadAir/RenderTargets/RT_InfoCard.RT_InfoCard' (0x00000234F6ECF500) Class 'TextureRenderTarget2D'>"
+    },
+    "caploc": "<Struct 'Vector' (0x000002349918B260) {x: 10000.000000, y: 10500.000000, z: 10000.000000}>",
+    "right": "<Struct 'Vector' (0x000002349918B260) {x: 1.000000, y: -0.000000, z: 0.000000}>",
+    "up": "<Struct 'Vector' (0x000002349918B260) {x: 0.000000, y: -0.000000, z: 1.000000}>"
+  },
+  "UI_Capture_Exploration": {
+    "loc": "<Struct 'Vector' (0x0000023499188FB0) {x: 0.000000, y: 500.000000, z: 48.000000}>",
+    "rot": "<Struct 'Rotator' (0x0000023499188FB0) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+    "class": "BP_ExplorationCapture_C",
+    "capture": {
+      "ortho_width": "400.0",
+      "projection_type": "<CameraProjectionMode.ORTHOGRAPHIC: 1>",
+      "texture_target": "<Object '/Game/UI/DeadAir/RenderTargets/RT_Exploration.RT_Exploration' (0x00000234F6ECE100) Class 'TextureRenderTarget2D'>"
+    },
+    "caploc": "<Struct 'Vector' (0x0000023499189FA0) {x: 0.000000, y: 500.000000, z: 48.000000}>",
+    "right": "<Struct 'Vector' (0x0000023499189FA0) {x: 1.000000, y: -0.000000, z: 0.000000}>",
+    "up": "<Struct 'Vector' (0x0000023499189FA0) {x: 0.000000, y: -0.000000, z: 1.000000}>"
+  },
+  "BP_Player_Lobby": {
+    "loc": "<Struct 'Vector' (0x0000023499189370) {x: -40.000000, y: 0.000000, z: 32.150000}>",
+    "rot": "<Struct 'Rotator' (0x0000023499189370) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+    "class": "BP_Player_C"
+  }
+}

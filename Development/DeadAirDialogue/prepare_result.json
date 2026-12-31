@@ -1,0 +1,11 @@
+{
+  "hud": "/Game/Blueprints/UI/BP_DeadAirHUD_Dialogue.BP_DeadAirHUD_Dialogue",
+  "imports": 8,
+  "audio_durations": {
+    "VO_Carrier_Opening": 6.530612468719482,
+    "VO_Carrier_Reply_Joke": 5.146122455596924,
+    "VO_Carrier_Reply_Reassure": 4.75428581237793,
+    "VO_Carrier_Reply_Worry": 8.907754898071289,
+    "VO_Carrier_GloveBridge": 5.56408166885376
+  }
+}
